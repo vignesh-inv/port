@@ -1,6 +1,7 @@
 
 import React from 'react';
 import { Github, Instagram, Linkedin, Mail, MapPin } from 'lucide-react';
+import { url } from 'inspector';
 
 const AboutSection: React.FC = () => {
   return (
@@ -18,24 +19,24 @@ const AboutSection: React.FC = () => {
               </div>
               <div>
                 <span className="block text-xs text-zinc-400">Location</span>
-                <span className="font-bold">Asia/Kabul</span>
+                <span className="font-bold">Tamil Nadu, India</span>
               </div>
             </div>
-
+{/* 
             <div className="flex items-center gap-2 p-2 rounded-xl bg-zinc-100 dark:bg-zinc-800">
-              <button className="flex-1 py-2 bg-white dark:bg-zinc-700 rounded-lg text-sm font-bold shadow-sm hover:scale-[1.02] active:scale-95 transition-all">English</button>
-              <button className="flex-1 py-2 text-sm text-zinc-500 font-medium hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Dari</button>
-            </div>
+               <button className="flex-1 py-2 bg-white dark:bg-zinc-700 rounded-lg text-sm font-bold shadow-sm hover:scale-[1.02] active:scale-95 transition-all">English</button> 
+              <button className="flex-1 py-2 text-sm text-zinc-500 font-medium hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Dari</button> 
+            </div> */}
           </div>
         </div>
 
         <div>
-          <h2 className="text-5xl font-extrabold mb-2">Noor Mohammad Rahmani</h2>
+          <h2 className="text-5xl font-extrabold mb-2">Vignesh k</h2>
           <p className="text-2xl text-zinc-500 dark:text-zinc-400 font-medium mb-12">Software Engineer</p>
 
           <div className="flex flex-wrap gap-4 mb-16">
             {[
-              { icon: Github, label: 'GitHub' },
+              { icon: Github, label: 'GitHub',url:'https://github.com/vignesh-inv' },
               { icon: Instagram, label: 'Instagram' },
               { icon: Linkedin, label: 'LinkedIn' },
               { icon: Mail, label: 'Email' },
@@ -49,7 +50,7 @@ const AboutSection: React.FC = () => {
 
           <div className="prose prose-zinc dark:prose-invert max-w-none text-lg text-zinc-600 dark:text-zinc-400 mb-20 leading-relaxed">
             <p>
-              I'm Mohammad Rahmani, a programmer who enjoys the creative process of turning challenges into opportunities. My work is fueled by a passion for innovation and a dedication to mastering new tools and techniques.
+              I'm Vignesh, a programmer who enjoys the creative process of turning challenges into opportunities. My work is fueled by a passion for innovation and a dedication to mastering new tools and techniques.
             </p>
             <p>
               I've been fortunate to contribute to an array of projects, from crafting efficient web applications to engineering enterprise-grade solutions. Still, mobile development remains my favorite canvas. Flutter lets me design apps that are as functional as they are engaging, delivering flawless user journeys.
@@ -64,17 +65,17 @@ const AboutSection: React.FC = () => {
               <div className="space-y-12">
                 {[
                   {
-                    company: 'Orhan Technology',
-                    role: 'Senior Software Engineer',
-                    period: '2024 - Present',
-                    description: 'Led a development team for a SaaS project, overseeing end-to-end development lifecycle and ensuring successful project delivery while mentoring junior developers.'
+                    company: 'QR Solutions (India) Pty Ltd.',
+                    role: 'Software Engineer',
+                    period: '2025 - Present',
+                    description: 'Implemented and maintained API integrations in Java, supporting backend services and collaborating with the development team.'
                   },
-                  {
+                  /* {
                     company: 'YouTube',
                     role: 'Flutter Content Creator',
                     period: '2019 - Present',
                     description: 'Created and published regular videos on YouTube covering a wide range of mobile development topics, with a focus on Flutter.'
-                  }
+                  } */
                 ].map((job, i) => (
                   <div key={i} className="relative pl-8 border-l-2 border-zinc-100 dark:border-zinc-800 group cursor-default">
                     <div className="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-blue-500 border-4 border-white dark:border-zinc-900 group-hover:scale-150 transition-transform duration-300" />
@@ -95,7 +96,8 @@ const AboutSection: React.FC = () => {
                 {[
                   { title: 'Mobile App Development', skills: 'Proficient in developing cross-platform mobile applications using Flutter and Dart, ensuring consistent user experience across iOS and Android.' },
                   { title: 'Web Development', skills: 'Skilled in building dynamic and responsive web applications using Laravel, Django, Go, and Next.js.' },
-                  { title: 'DevOps & Deployment', skills: 'Experienced in implementing CI/CD pipelines, containerization with Docker, and cloud infrastructure management.' }
+                  { title: 'DevOps & Deployment', skills: 'Experienced in implementing CI/CD pipelines, containerization with Docker, and cloud infrastructure management.' },
+                  { title: 'Api integration', skills: 'Developed and maintained API integrations using Java, supporting backend services and ensuring smooth data exchange between systems..' }
                 ].map((skill, i) => (
                   <div key={i} className="p-8 rounded-3xl bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-100 dark:border-zinc-800 hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
                     <h4 className="text-lg font-bold mb-4">{skill.title}</h4>
